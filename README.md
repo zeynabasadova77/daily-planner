@@ -4,7 +4,7 @@ Server və internet bağlantısı tələb etməyən, sadə HTML, CSS və JavaScr
 
 ## İstifadə
 
-`index.html` faylını brauzerdə açın. Tapşırıqlar və gündəlik qeydlər brauzerin `localStorage` yaddaşında, yalnız bu cihazda saxlanılır.
+`index.html` faylını brauzerdə açın. HTML faylı CSS və JavaScript-i özündə daşıyır, buna görə ayrıca fayllar yüklənməsə belə tam işləyir. `styles.css` və `app.js` ayrıca redaktə üçün saxlanılan mənbə fayllarıdır; dəyişikliklərdən sonra onları `index.html`-ə də daxil edin. Tapşırıqlar və gündəlik qeydlər brauzerin `localStorage` yaddaşında, yalnız bu cihazda saxlanılır.
 
 ## İmkanlar
 
