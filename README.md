@@ -1,10 +1,10 @@
 # Günüm — gündəlik planlayıcı
 
-Server və internet bağlantısı tələb etməyən, sadə HTML, CSS və JavaScript ilə hazırlanmış gündəlik planlayıcı.
+Server və internet bağlantısı tələb etməyən, tək HTML faylı ilə hazırlanmış gündəlik planlayıcı.
 
 ## İstifadə
 
-`index.html` faylını brauzerdə açın. Tapşırıqlar və gündəlik qeydlər brauzerin `localStorage` yaddaşında, yalnız bu cihazda saxlanılır.
+`index.html` faylını brauzerdə açın (telefona göndərib birbaşa aça da bilərsiniz — bütün stil və skriptlər faylın içindədir, əlavə fayl lazım deyil). Tapşırıqlar və gündəlik qeydlər brauzerin `localStorage` yaddaşında, yalnız bu cihazda saxlanılır.
 
 ## İmkanlar
 
